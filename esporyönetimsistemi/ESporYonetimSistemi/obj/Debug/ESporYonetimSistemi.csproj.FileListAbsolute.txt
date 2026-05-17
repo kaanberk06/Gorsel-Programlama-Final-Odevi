@@ -1,0 +1,7 @@
+C:\Users\Kerem\Desktop\Berk\ESporYonetimSistemi\bin\Debug\ESporYonetimSistemi.exe.config
+C:\Users\Kerem\Desktop\Berk\ESporYonetimSistemi\bin\Debug\ESporYonetimSistemi.exe
+C:\Users\Kerem\Desktop\Berk\ESporYonetimSistemi\bin\Debug\ESporYonetimSistemi.pdb
+C:\Users\Kerem\Desktop\Berk\ESporYonetimSistemi\obj\Debug\ESporYonetimSistemi.csproj.AssemblyReference.cache
+C:\Users\Kerem\Desktop\Berk\ESporYonetimSistemi\obj\Debug\ESporYonetimSistemi.csproj.CoreCompileInputs.cache
+C:\Users\Kerem\Desktop\Berk\ESporYonetimSistemi\obj\Debug\ESporYonetimSistemi.exe
+C:\Users\Kerem\Desktop\Berk\ESporYonetimSistemi\obj\Debug\ESporYonetimSistemi.pdb
